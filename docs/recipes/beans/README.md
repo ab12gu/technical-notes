@@ -1,5 +1,7 @@
 # Beans
 
+Some recipes will be on cultural foods [section](./../cultural_foods)!
+
 They are seeds of some plants of legumes. It is sold fresh or by drying! They are summer crops (except peas) and India is its largest producer. 
 
 [https://en.wikipedia.org/wiki/Bean](https://en.wikipedia.org/wiki/Bean)
