@@ -10,6 +10,8 @@ Just add your item to the cart &&& add the order info to our [google-sheet](http
 
 I am providing you a service by giving you this, so please be respectful and don't take advantage of me or take too much of my time because I am way too busy already. 
 
+Each warehouse store below has a different minimum before ordering ($200 -> $600). Once minimum is met, we try to order the stuff but since everyone is a volunteer, orders get delayed. Hopefully, orders go thru every couple weeks (faster in summertimes)
+
 ## Links
 
 Warehouse sources for the Bikery:
