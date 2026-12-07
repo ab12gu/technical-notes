@@ -16,3 +16,4 @@ Just a list of recipes I make, will try to make, have made at one point, or will
 # TODO
 
 - Make Pani Puri
+- [Bean Curd (tofu skin)](https://en.wikipedia.org/wiki/Tofu_skin)
