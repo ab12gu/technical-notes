@@ -22,3 +22,18 @@ General yearly exam tests:
 - TSH
     - Thyroid was low in 2026
 - Vitamin D (25-OH)
+
+## Supplemental
+
+Generally not covered my insurance
+
+- MRI (Bryan Johnson recommends yearly)
+    - he offers a low cost version
+- CGM (continuous glucose monitor)
+    - determine what spikes your insulin or how to recover insulin
+    - generally only covered for diabetes/prediabetes
+    - lower ever year due to competition for non-medical uses   
+
+
+
+
