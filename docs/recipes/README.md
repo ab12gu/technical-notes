@@ -13,7 +13,11 @@ Just a list of recipes I make, will try to make, have made at one point, or will
     - Recc from Bobby & Sarah Eggs
     - $30 desktop mac, $5 ios
 
-# TODO
+# Future Reading
 
-- Make Pani Puri
 - [Bean Curd (tofu skin)](https://en.wikipedia.org/wiki/Tofu_skin)
+- [wiki/juniper_berry](https://en.wikipedia.org/wiki/Juniper_berry)
+- [wiki/black_pepper](https://en.wikipedia.org/wiki/Black_pepper)
+- [wiki/long_pepper](https://en.wikipedia.org/wiki/Long_pepper)
+
+
