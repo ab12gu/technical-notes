@@ -1,8 +1,31 @@
 # Pins
 
-Free Sunday Craft Club, 1pm
+Large pin maker: [$40 on amazon](https://www.amazon.com/s?k=pin+making+machine)
 
-Location: [Asylum Collective, 108 South Jackson Street B Seattle, WA 98104](https://maps.app.goo.gl/etGwx9EYRty84GYp9)
+## How to make
+
+DIY 
+
+- [YTB short from aluminum can](https://www.youtube.com/shorts/06qKK5BbVhY)
+- [YTB short from can + tape + glue + heatgun](https://www.youtube.com/shorts/T87nC6KxoDg)
+- [YTB short cardboard](https://www.youtube.com/shorts/1uUaV5y4kbs)
+- [YTB short - reuse and old pin](https://www.youtube.com/shorts/KZi5ck0jQXo)
+- [YTB short - bottlecap pin](https://www.youtube.com/shorts/IrVZ4EUqJ-E)
+    - acrylic paint + clear nailpolish + safety pin
+    
+Using pinmaker
+
+- [YTB short pinmaker](https://www.youtube.com/shorts/cDmXR8E8dhc)
+
+## Local
+
+
+Free Sunday Craft Club in Pioneer Square, 1pm (seems sometimes on Saturday?)
+
+- [https://www.asylumcollective.org/events](https://www.asylumcollective.org/events)
+- Location: [Asylum Collective, 108 South Jackson Street B Seattle, WA 98104](https://maps.app.goo.gl/etGwx9EYRty84GYp9)
+
+Description:
 
 - we have SO much available: airbrush sets
 - sewing machines
