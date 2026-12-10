@@ -14,6 +14,15 @@ Most places require you to be a member of Yoga Alliance. And Yoga Alliance has a
 
 There are some places that offer shorter trainings. Those are the ones to avoid. It’s usually a training through a national chain that might give you a sign-on bonus, but then pays you very minimal per class.
 
+### Courses 
+
+[https://ahimsaseattle.com/pages/teacher-training](https://ahimsaseattle.com/pages/teacher-training)
+
+- 200 hour training
+- w/ Nancy and Julia (who Melissa recommended)
+- 8 weeks, 5 night retreat, online hours
+- $3,600 (scholarships available)
+
 ## From Jasmine
 
 Certified at CorePower
