@@ -25,6 +25,11 @@ Creatine, [https://blueprint.bryanjohnson.com/products/creatine?](https://bluepr
 3. Extra virgin olive oil
 4. Berries
 
+[YTB - Top 100 Foods Talon Fitness](https://www.youtube.com/watch?v=kH6rIYXZ08U)
+
+- has their bias towards meat/fish
+- but fun watch, some other of his vids are pretty fun too :)
+
 ## Post workout
 
 - Veggies
