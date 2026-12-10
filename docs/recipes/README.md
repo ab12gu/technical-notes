@@ -20,4 +20,11 @@ Just a list of recipes I make, will try to make, have made at one point, or will
 - [wiki/black_pepper](https://en.wikipedia.org/wiki/Black_pepper)
 - [wiki/long_pepper](https://en.wikipedia.org/wiki/Long_pepper)
 
+## Vids
 
+[Are condiments worth making - YTB](https://www.youtube.com/watch?v=06KjObOff8w)
+
+- For taste sure
+    - or to reduce preservatives & salt
+- For cost, probably only if homegrown ingredients
+    - or saurkraut & hummus!
