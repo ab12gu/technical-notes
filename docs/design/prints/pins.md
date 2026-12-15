@@ -24,6 +24,7 @@ Free Sunday Craft Club in Pioneer Square, 1pm (seems sometimes on Saturday?)
 
 - [https://www.asylumcollective.org/events](https://www.asylumcollective.org/events)
 - Location: [Asylum Collective, 108 South Jackson Street B Seattle, WA 98104](https://maps.app.goo.gl/etGwx9EYRty84GYp9)
+- [Sat 5-8pm](https://www.eventbrite.com/e/remake-free-craft-day-with-supplies-clothes-gift-wrapping-tickets-1992174045197)
 
 Description:
 
