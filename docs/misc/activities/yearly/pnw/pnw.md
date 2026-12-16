@@ -2,7 +2,14 @@
 
 ## Winter
 
-## Turkeytrots
+[https://equinoxstudios.org/events/](https://equinoxstudios.org/events/)
+
+- Annual Very Open House
+    - mid Dec 3 pm - late
+- Else, Monthly Art Attack: Sat 6pm - 9pm 
+- Georgetown
+
+### Turkeytrots
 
 - lol thanksgiving time
 
