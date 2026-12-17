@@ -18,3 +18,10 @@
     - 0.3-0.5 length
     - 2mm width
     - put something under pressure foot to keep horizontally aligned
+
+[ytb - How To Replace And Sew A Pocket On Any Pair Of Denim Jeans! ](https://www.youtube.com/watch?v=PSUpzkm5yaU)
+
+- haven't watched!
+- but like how she changed material of back pocket to plaid 
+
+[ytb - Sew the Perfect Jeans Front Pocket: Easy Step-by-Step Tutorial](https://www.youtube.com/watch?v=oGrgk96yFcM)
