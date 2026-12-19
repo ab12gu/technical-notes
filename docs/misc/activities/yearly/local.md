@@ -43,7 +43,6 @@
 - [https://www.thefair.com/](https://www.thefair.com/)
 - All of September
 
-
 ## Folklife
 
 [https://nwfolklife.org/](https://nwfolklife.org/)

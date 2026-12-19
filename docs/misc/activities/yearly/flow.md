@@ -16,6 +16,7 @@
 - parties and performances by night
 - Workshops in the areas of Object Manipulation, (hoop dance, juggling, poi and staff spinning)
     - and Yoga (and Acro Yoga & SLACK LINE)
+
 ## Kindle NW
 
 [https://kindlenw.org/](https://kindlenw.org/)
