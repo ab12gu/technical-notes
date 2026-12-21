@@ -12,8 +12,11 @@
 - Time: 5:15 - 8:45
 - Location: Ballard Community Center
 
+[https://jugglingmap.org/](https://jugglingmap.org/)
+
 [https://www.thewjf.com/](https://www.thewjf.com/)
 
 - World Juggling Federation
 - 1 week in December, but rotating locations
+
 
