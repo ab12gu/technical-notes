@@ -8,3 +8,7 @@
 
 - Caphill
 
+[https://nwartandframe.com/](https://nwartandframe.com/)
+
+- West seattle
+- good drawing books/agendas
