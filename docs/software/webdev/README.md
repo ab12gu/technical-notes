@@ -11,3 +11,9 @@ $ python3 -m http.server 2000
 ```
 
 [https://github.com/ab12gu/gamenight/tree/release/v1](https://github.com/ab12gu/gamenight/tree/release/v1)
+
+## Generate sites
+
+[https://www.godaddy.com/websites/website-builder?](https://www.godaddy.com/websites/website-builder?)
+
+- give prompt to generate website
