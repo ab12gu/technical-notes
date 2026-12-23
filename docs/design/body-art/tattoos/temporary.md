@@ -13,3 +13,15 @@
 ## Henna
 
 Unbroken henna leaves will not stain the skin because the active chemical agent, lawsone, is bound within the plant. However, dried henna leaves will stain the skin if they are mashed into a paste. The lawsone will gradually migrate from the henna paste into the outer layer of the skin and bind to the proteins in it, creating a stain.
+
+## Jagua
+
+**NOTE:** Not many options on Amazon and seem pricier and liquid form. Probably best to stick with Henna!
+
+Extract of the fruit Genipa americana, also known as jagua. Originated from South America, but transferred into NA & EU to supplement henna body art.
+
+Surface application of a dye which then sets within a few hours, staining the upper layer of skin, or epidermis
+
+- since your body regularly sheds the epidermis, it will fade overtime (exfoliation)
+- color develops over days after application - becoming black-blue
+- stain on the skin lasts one to two weeks

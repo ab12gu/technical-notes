@@ -1,6 +1,4 @@
-# Risks
-
-Tattoo inks contain suspended pigment particles. Particles are deposited in the dermis, where immune cells take them up
+# Concerns
 
 Look for inks compliant with EU REACH restrictions
 
@@ -9,11 +7,15 @@ Look for inks compliant with EU REACH restrictions
     - PAHs 
     - or unnecessary heavy-metal contaminants
 
+## Biology
+
+Tattoo inks contain suspended pigment particles. Particles are deposited in the dermis, where immune cells take them up
+
 **Long-term retention:** Macrophages (immune cells) engulf pigment particles. When these cells die, other macrophages can take up the particles, helping tattoos persist.
 
 Tattoo pigments can cause persistent local immune responses
 
-## MORE
+## Ink Concerns
 
 Some tattoo inks can contain:
 
@@ -22,11 +24,11 @@ Some tattoo inks can contain:
 - Heavy metals, including nickel, chromium, cobalt and lead, depending on the ink.
 - Titanium dioxide and other persistent inorganic particles.
 
-UV exposure and laser removal can also change pigment chemistry.
+UV exposure can change pigment chemistry.
 
-There are concerns that chronic inflammation, oxidative stress and exposure to certain breakdown products could contribute to cancer development.
+Concerns that chronic inflammation
 
-However, we do not currently have convincing evidence that getting a tattoo causes cancer.
+NOTE: No convincing evidence that getting a tattoo causes cancer.
 
 ## Removal
 

@@ -11,9 +11,26 @@ I think the goto is to just buy a cheap, highly reviewed gun from amazon + ink/n
     - good recc for stencil-thermal printer
     - [ytb - same guy, similar video](https://www.youtube.com/watch?v=qPez9LtiChU)
 
-Notes:
+## Needle Size
 
-- make sure you pull the skin tight when tattooing
+- 7RL (7 Round Liner) is the most versatile starting
+    - larger == thicker
+
+| Needle Size | Line Weight | Best Uses |
+| :--- | :--- | :--- |
+| **1RL – 3RL** | Ultra-fine to fine | Micro-realism, tiny lettering, delicate details |
+| **5RL** | Light to medium | Small designs, script, controlled everyday lines |
+| **7RL** | Medium (standard) | All-around outlines for medium-sized tattoos |
+| **9RL – 11RL** | Bold | Heavy outlines, larger lettering, neo-traditional work |
+| **14RL – 18RL** | Extra bold | Thick American traditional outlines in a single pass |
+
+
+## TODO
+
+- Needle sizes for stick/poke
+- Tattoo gun (probably just cheap/highly rated amazon)
+    - voltage vs speed (I think its just based on practice)
+- Least toxic inks!
 
 ## Stencil
 
@@ -56,6 +73,8 @@ Margot recommended:
 Or an peel of orange
 
 ## Stick and poke
+
+You redip every 2-5 pokes. Only dip a couple mm. May need a water cup to rinse off if gunk sticks to tip.
 
 - Just dip a needle into ink and then into your skin 
     - sanitize area
