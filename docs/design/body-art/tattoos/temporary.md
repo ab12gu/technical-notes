@@ -14,6 +14,10 @@
 
 Unbroken henna leaves will not stain the skin because the active chemical agent, lawsone, is bound within the plant. However, dried henna leaves will stain the skin if they are mashed into a paste. The lawsone will gradually migrate from the henna paste into the outer layer of the skin and bind to the proteins in it, creating a stain.
 
+- 4-6 hours for henna to set
+- last a few weeks
+- scrape off, don't use soap
+
 ## Jagua
 
 **NOTE:** Not many options on Amazon and seem pricier and liquid form. Probably best to stick with Henna!
