@@ -17,6 +17,10 @@ To apply, you need to fill out:
 - [https://www.wahealthplanfinder.org/us/en/home-page.html](https://www.wahealthplanfinder.org/us/en/home-page.html)
 - Also used to renew your insurance (yearly or biyearly as stated above)
 
+## Benefits
+
+[wellpoint benefits page](https://member.wellpoint.com/secure/my-health-dashboard/my-rewards)
+
 ## Plans
 
 [https://www.hca.wa.gov/assets/free-or-low-cost/19-0084-apple-health-managed-care-plan-comparison-chart.pdf](https://www.hca.wa.gov/assets/free-or-low-cost/19-0084-apple-health-managed-care-plan-comparison-chart.pdf)
