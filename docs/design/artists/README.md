@@ -2,6 +2,8 @@
 
 ## Local Artists
 
+- [https://www.tylertheillustrator.com/](https://www.tylertheillustrator.com/)
+- [https://elizabethcamillettiart.com/](https://elizabethcamillettiart.com/)
 
 ## Famous Artists (that I like)
 
