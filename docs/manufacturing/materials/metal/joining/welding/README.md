@@ -13,5 +13,3 @@ Alternatively, solvent welding (of thermoplasics) can use chemicals and solid-st
 ## Videos
 
 [YTB -  Every Type of Weld Explained in 8 Minutes](https://www.youtube.com/watch?v=tW5_mcJsZvM)
-
-
