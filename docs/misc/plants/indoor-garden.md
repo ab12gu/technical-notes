@@ -4,13 +4,13 @@ Plants I am considering:
 
 | Plant                | Harvest frequency | Light per day | Replant?               |
 | -------------------- | ----------------- | ------------- | ---------------------- |
+| **Thai chili**      | Several times/month           | 14–16 h       | Every 2–5 years  |
+| **Cilantro**             | 1–2 times/week    | 12–16 h       | Every 4–8 weeks        |
 | Basil                | 1–2 times/week    | 12–16 h       | No                     |
 | Mint                 | 1–2 times/week    | 10–14 h       | Every 1–3 years        |
-| Cilantro             | 1–2 times/week    | 12–16 h       | Every 4–8 weeks        |
 | Parsley              | Weekly            | 10–14 h       | Every 1–2 years        |
 | Dill                 | Every 1–2 weeks   | 12–16 h       | Every 6–12 weeks       |
 | Chili peppers   | Several times/month           | 14–16 h       | Every 2–5 years  |
-| Thai chili      | Several times/month           | 14–16 h       | Every 2–5 years  |
 
 ## All options
 
