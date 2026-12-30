@@ -19,7 +19,7 @@ I don't really know where to put this as a "vegan meat", so put under meats. May
 - 1 tsp apple cider vinegar
 - 2 tsp flavorless coconut oil (melted)
 
-Add above to food processor then gradually add gluten
+Add above to food processor then gradually add gluten. ORRR I think you can just smush chickpeas and mix all by hand in bowl!
 
 - 1 ½ cups vital wheat gluten (plus more as needed)
 

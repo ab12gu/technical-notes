@@ -32,6 +32,8 @@
 
 1. Preheat oven to 350 F
 2. Mix flaxseed + water in food process and let rest for few min
+    - you can break flaxseed with morter and pestle or buy ground flax seed
+        - this allows you to mix w/ spoon or whisk
 3. Mix everything else in 
 4. Add dots of peanut butter (mix it w/ powdered sugar) on top
     - and chocolate chips!
