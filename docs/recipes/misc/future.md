@@ -6,10 +6,9 @@
 
 ## Recipes to add:
 
-- Cauliflower
 - Cabbage
-- Seitan, [https://thebuddhistchef.com/recipe/seitan/](https://thebuddhistchef.com/recipe/seitan/)
-    - recommended from Charcol in eastvan polo
+    - soaked/spiced chinese version
+    - kimchi
 
 ## TOADD
 
