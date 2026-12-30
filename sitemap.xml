@@ -2209,10 +2209,6 @@
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://notes.abgup.com/misc/entertainment/movies/</loc>
-         <lastmod>2026-12-30</lastmod>
-    </url>
-    <url>
          <loc>https://notes.abgup.com/misc/entertainment/news/</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
@@ -2230,6 +2226,14 @@
     </url>
     <url>
          <loc>https://notes.abgup.com/misc/entertainment/youtube/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://notes.abgup.com/misc/entertainment/movies/liked/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://notes.abgup.com/misc/entertainment/movies/movies/</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
@@ -2658,6 +2662,10 @@
     </url>
     <url>
          <loc>https://notes.abgup.com/recipes/meat/seitan/</loc>
+         <lastmod>2026-12-30</lastmod>
+    </url>
+    <url>
+         <loc>https://notes.abgup.com/recipes/meat/tofu/</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
