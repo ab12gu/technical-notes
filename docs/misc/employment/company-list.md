@@ -1,0 +1,234 @@
+---
+level: classified
+---
+
+# Company list
+
+## Local Big Software Companies
+
+- Apple
+    - Farzad
+    - Collin
+    - Arsham
+- Microsoft**
+    - Brandon
+- Anduril**
+    - Kalinda
+- Anvil and 
+- Blue Origin
+- Atlassian
+- Netflix
+- Databricks
+- Stripe
+- [ByteDance](https://joinbytedance.com/)
+- Meta
+- xAI
+- Antrhopic
+
+## Local Hardware Companies
+
+- Amazon (SLU)
+- BRINC Drones (fremont)
+- Sesame (bellevue)
+- Anduril Industries (wallingford)
+- Hubble Network
+- Zoox
+- Hardware FYI (Mihir is cofounder, Seattle)
+- Kapta Space
+- Hubble Network
+- Everest Consultants
+- Zeno Power
+- Fresh Consulting (Bellevue)
+    - lower pay
+- Aetherflux (waterfront)
+- Boeing (tukwila)
+- Zeno Power
+- Carbon Robotics
+- ElasixAI
+- Gravitics Inc
+- Bruker Nano Surfaces & Metrology
+- Interlune (seattle)
+- qumulo
+- cyient
+- gravitics (seattle)
+- accord technologies
+- toradex
+- Festo USA
+- Blacksky
+- Amphenol CIT
+- david evans and associates (seattle)
+- Google (Fremont/SLU)
+- Axon (seattle)
+- texas instruments (bellevue)
+- impinj (seattle)
+- Armada (bellevue)
+- Coreweave (bellevue) https://www.coreweave.com/careers 
+- diversified (seattle)
+- AMD (bellevue)
+- Coreweave (bellevue)
+- iheartmedia
+- Jacobs (bellevue)
+- Simbe (seattle)
+- blacksky (tukwila)
+- cisco (seattle)
+- endurance energy
+
+## Local Software Companies
+
+- Redmond/Kent
+- HCLTech (Redmond)
+- sigma design (redmond)
+- ATS automation (renton)
+- Astronics AES (Redmond)
+- Microsoft (Redmond)
+- Amazon (Redmond)
+- SpaceX (Redmond)
+- Blue Origin (Kent)
+- Boeing (Auburn)
+- Nvidia (Redmond)
+- Stoke Space 
+- Meta (Redmond)
+- Monolithic Power Systems (kirkland)
+- Honeywell Aerospace, (redmond)
+- Delart (redmond)
+- Kenworth/Paccar (kirkland)
+- Nice/SpeakerCraft Audio Solutions (kent)
+- Heads Up Technology (kirkland)
+- Echodyne (kirkland)
+- AIM (Redmond)
+- Kymeta Corp (Redmond)
+- Iron Systems (redmond)
+- L3Harris (redmond)
+- Denali Advanced Integration
+- terex
+- Nice group (kent)
+- Davis wire (kent)
+- einfochips (redmond)
+- tech mahindra (redmond)
+
+## OUT OF ZONE 
+
+- hyperterm associates (kent)
+- Korry Electronics (everett)
+- pacific defence (mukiteo)
+- Google (Redmond)
+- PTR Global (redmond)
+- Bausch health companies (bothell)
+- Zap energy (everett)
+- Zetec (snoqualmie)
+- Avalangche Energy (tukwila)
+- Helion (Everitt) - Building the world's first fusion power plant	
+	- semiconducotr device engineer 200k+
+- Crane Aerospace (Lynnwood)
+- magnix (Everett)
+- karman space (mukiteo)
+- Process Automation Engineer (Snoquamie)
+- Philips (bothell)
+- broetje Automation (everett)
+- Fluke (everett)
+- Aimbridge Energy Group (montlake Terrance)
+- Leviton (bothell)
+- crane company (lynnwood)
+
+## REMOTE
+
+- Airbnb
+- linkedin
+- [https://careers.compass-usa.com/jobs](https://careers.compass-usa.com/jobs)
+- [https://jobs.uber.com/en/](https://jobs.uber.com/en/)
+- [https://careers.snowflake.com/us/en](https://careers.snowflake.com/us/en)
+- [salesforce](https://www.salesforce.com/company/careers/)
+- [pinterest](https://www.pinterestcareers.com/)
+- [oracle](https://www.oracle.com/careers/)
+- [coupang](https://www.coupang.jobs/en/)
+- [block](https://block.xyz/careers/jobs)
+- [snap](https://careers.snap.com/ )
+- [walmart](https://www.walmart.com/)
+- [lyft](https://www.lyft.com/)
+- [X](https://x.com/XCareers?lang=en)
+- [angl](https://www.angi.com/)
+- [instacard](https://www.instacart.com/)
+- [plaid](https://plaid.com/)
+- [temporal](https://temporal.io/)
+- [convoy](https://convoy.com/)
+- GM Genuine Parts & ACDelco
+- [pluralsight](https://www.pluralsight.com/careers)
+- [qualtrics](https://www.qualtrics.com/careers/us/en)
+- [rippling](https://www.rippling.com/careers)
+- DoorDash
+- Netflix
+- [palantir](https://www.palantir.com/careers/)
+- [nvidia](https://www.nvidia.com/en-us/about-nvidia/careers/)
+- [meituan](https://hr.meituan.com/en)
+- [waymo](https://careers.withwaymo.com/jobs/search)
+- [joinbytedance](https://joinbytedance.com/search)
+- [plaid](https://plaid.com/careers/)
+- [rokt](https://www.rokt.com/company/careers)
+- [anduril](https://www.anduril.com/careers)
+- [ramp](https://ramp.com/careers)
+- [instacart](https://www.instacart.careers/current-openings)
+- [workday](https://www.workday.com/en-us/company/careers/overview.html)
+- [ashbyhq](https://jobs.ashbyhq.com/patreon)
+- [ebayinc](https://careers.ebayinc.com/)
+- [geheatlhcare](https://careers.gehealthcare.com/global/en/search-results)
+- [smartsheet](https://www.smartsheet.com/careers)
+- ABC Technologies
+- [qualtrics](https://www.qualtrics.com/careers/us/en)
+- [flexport](https://www.flexport.com/careers/)
+- [robinhood](https://careers.robinhood.com/)
+- Adobe
+- [alienai](https://allenai.org/careers)
+- [broadcom](https://www.broadcom.com/company/careers)
+- [nextdoor](https://about.nextdoor.com/careers-list/)
+- [https://www.shopify.com/careers](shopify)
+- [affirm](https://www.affirm.com/careers)
+- [zoox](https://zoox.com/careers)
+- [https://www.duolingo.com/](https://www.duolingo.com/)
+- The Trade Desk jobs
+- atlassian
+- meta
+- costco
+- [https://www.genscript.com/CareerOverview.html](https://www.genscript.com/CareerOverview.html)
+- zoom
+- gradial
+- Feather
+- Premera Blue Cross
+- Plenful
+- Nintendo
+- NexHealth
+- CADDI
+- Braintrust
+- Impetus
+- Binti
+- Avante
+- Ring
+- Ampcus
+- Rivet
+- Cambia Health
+- JP Morgan Chase
+- whatnot
+- Robinhood
+- Kymeta
+- Redfin
+- Alibaba
+- QXO
+- HackerOne
+- Snap Inc
+- Stripe
+- Spotnana
+- Remitly
+- Carbon Robotics
+- Starbucks
+- tiktok
+- Truveta
+- k2 space
+- Coreweave
+- docusign
+- helloaxel
+- spacexsi
+- usebraintrust
+- worldscape
+- rippling
+- GM
+- Wyze
+
